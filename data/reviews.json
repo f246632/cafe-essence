@@ -1,0 +1,24 @@
+{
+  "google_rating": "3.0/5",
+  "total_reviews": "Limited reviews",
+  "reviews": [
+    {
+      "author": "Google User",
+      "rating": 5,
+      "text": "Good coffee and cool service. A comfortable place to relax.",
+      "date": "2024"
+    },
+    {
+      "author": "Local Visitor",
+      "rating": 4,
+      "text": "Great selection of tea varieties. Perfect for working on your laptop.",
+      "date": "2024"
+    },
+    {
+      "author": "Berlin Resident",
+      "rating": 5,
+      "text": "Excellent coffee quality and cozy atmosphere. A hidden gem in Kreuzberg!",
+      "date": "2024"
+    }
+  ]
+}

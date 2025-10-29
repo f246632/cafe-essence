@@ -1,0 +1,78 @@
+{
+  "coffee": [
+    {
+      "name": "Espresso",
+      "description": "Classic Italian espresso",
+      "price": "€2.50"
+    },
+    {
+      "name": "Cappuccino",
+      "description": "Espresso with steamed milk foam",
+      "price": "€3.50"
+    },
+    {
+      "name": "Flat White",
+      "description": "Velvety microfoam with espresso",
+      "price": "€3.80"
+    },
+    {
+      "name": "Latte Macchiato",
+      "description": "Layered espresso with milk",
+      "price": "€3.80"
+    },
+    {
+      "name": "Cold Brew",
+      "description": "Smooth cold-extracted coffee",
+      "price": "€4.00"
+    }
+  ],
+  "tea": [
+    {
+      "name": "Earl Grey",
+      "description": "Classic bergamot-infused black tea",
+      "price": "€3.00"
+    },
+    {
+      "name": "Green Tea Selection",
+      "description": "Various premium green teas",
+      "price": "€3.20"
+    },
+    {
+      "name": "Herbal Infusions",
+      "description": "Chamomile, mint, and fruit teas",
+      "price": "€3.00"
+    },
+    {
+      "name": "Matcha Latte",
+      "description": "Japanese green tea with milk",
+      "price": "€4.50"
+    }
+  ],
+  "food": [
+    {
+      "name": "Croissant",
+      "description": "Buttery French pastry",
+      "price": "€2.50"
+    },
+    {
+      "name": "Avocado Toast",
+      "description": "Sourdough with fresh avocado",
+      "price": "€6.50"
+    },
+    {
+      "name": "Breakfast Sandwich",
+      "description": "Egg, cheese, and vegetables",
+      "price": "€5.50"
+    },
+    {
+      "name": "Salad Bowl",
+      "description": "Fresh seasonal salad",
+      "price": "€7.50"
+    },
+    {
+      "name": "Cheesecake",
+      "description": "Homemade creamy cheesecake",
+      "price": "€4.50"
+    }
+  ]
+}
